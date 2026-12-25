@@ -1,0 +1,5 @@
+[![make.fun · u-jackxyz72-one-image-prompt-that-always-works-5bffd438](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
+[![rank](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/tanakatsu33/oneimgprompt-fin1226-repo/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
+[![reward](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/tanakatsu33/oneimgprompt-fin1226-repo/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
+
+A reusable, subject-agnostic image prompt whose one forced visual detail—a window-blind shadow stripe—can fall across any subject.
